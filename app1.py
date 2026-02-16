@@ -13,7 +13,9 @@ app.config["UPLOAD_FOLDER"] = UPLOAD_FOLDER
 def index():
     result = None
     error = None
-
+    # if any error occurs remove the comments for below two lines
+    #job_skills=[]
+    #resume_skills=[]
     if request.method == "POST":
 
         job_description = request.form.get("job_description")
@@ -71,3 +73,4 @@ def index():
 
 if __name__ == "__main__":
     app.run(debug=True)
+
